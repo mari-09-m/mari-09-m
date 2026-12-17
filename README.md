@@ -51,7 +51,7 @@ Open to on-site, hybrid, and remote opportunities.
 
 🌐 [Portfolio Website](https://mari-09-m.github.io/Portfolia-Mari/)
 
-📄 [View My CV](https://github.com/mari-09-m/Portfolia-Mari/blob/main/assets/Resume.pdf)
+📄 [View My CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf)
 
 💻 [My Repositories](https://github.com/mari-09-m?tab=repositories)
 
