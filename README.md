@@ -1,63 +1,22 @@
+# Mari Lkhagvadulam Boldbayar
 
-# 👋 Hi, I'm Mari Lkhagvadulam Boldbayar
+I’m Mari, an MSc Cybersecurity student at the National College of Ireland in Dublin. I worked in accounting in Mongolia and hotel operations in South Korea before moving into computing.
 
-### 🔐 Cybersecurity | SOC Analysis | Digital Forensics | Network Security
+[Portfolio](https://mari-09-m.github.io/Portfolia-Mari/) · [CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=20261219) · [LinkedIn](https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/) · [Email](mailto:Lhaagiimaa@gmail.com)
 
-🎓 MSc Cybersecurity Student — National College of Ireland  
-🎓 Higher Diploma in Science in Computing — NCI, May 2026  
-📍 Dublin, Ireland
+## A finding from my Android lab
 
-## 👩‍💻 About Me
+I wanted to know what remained in Telegram’s local files after I deleted a test message. I used Python to search for a marker I had put in the message. It appeared twice in the SQLite database and 14 times in the write-ahead log.
 
-I am an MSc Cybersecurity student with a background in computing and hands-on academic experience in network security, Android digital forensics, and data privacy.
+I could show that the marker was still there, but I couldn’t reconstruct a complete message from those matches.
 
-My practical work includes network reconnaissance, traffic analysis, Android application investigation, digital evidence collection, and forensic documentation.
+[Read the findings](https://github.com/mari-09-m/Android-Application-Forensics/blob/main/investigations/telegram/findings.md) · [See the method](https://github.com/mari-09-m/Android-Application-Forensics/blob/main/investigations/telegram/methodology.md)
 
-I am interested in SOC operations, cybersecurity analysis, digital forensics, and incident response. I am open to internship, graduate, trainee, and junior-level opportunities.
+## Other work
 
-## 🛠️ Technical Skills
+- [Network traffic analysis](https://github.com/mari-09-m/Network-Security-Investigations/tree/main/investigations/layover) — I captured a test login in an authorised lab and documented which details were readable over HTTP.
+- [Smart meter privacy](https://mari-09-m.github.io/Portfolia-Mari/#privacy) — My part of a group study looked at what household electricity readings could reveal about daily routines.
+- [Smart Home Automation](https://github.com/mari-09-m/SmartHomeAutomation) — A Java project using gRPC and Protocol Buffers to communicate between services.
+- [ALT Travel](https://github.com/mari-09-m/ALTTravelALT) — A group web project with interactive tours and simulated booking forms. [Open the demo](https://mari-09-m.github.io/ALTTravelALT/)
 
-**Security Tools:** Kali Linux, Wireshark, Nmap, tcpdump, Autopsy, FTK Imager, ADB, JADX
-
-**Security Skills:** Network Scanning, Traffic Analysis, Log Analysis, Digital Forensics, Evidence Collection, SHA-256 Verification
-
-**Programming:** Java, Python, JavaScript, SQL
-
-**Platforms & Development:** Linux, Windows, Android Emulator, VirtualBox, Git, GitHub, MySQL, gRPC
-
-## 🔬 Featured Technical Projects
-
-### 📱 Android Application Forensics
-Controlled forensic examination of Telegram on Android, including log analysis, evidence collection, static examination, and dynamic testing.
-
-### 🛡️ Network Security Investigations
-Network reconnaissance, service enumeration, traffic analysis, and security observations in an authorised Hack The Box laboratory.
-
-### 🔒 Smart Meter Data Privacy & Security
-Research into GDPR, data governance, privacy risks, and cybersecurity considerations in Ireland's smart metering infrastructure.
-
-### 🏠 Smart Home Automation
-Distributed system developed using Java, gRPC, and Protocol Buffers.
-
-Detailed technical case studies and sanitised evidence are being prepared.
-
-## 🎯 Career Interests
-
-SOC Analyst | Cybersecurity Analyst | Digital Forensics | Incident Response | Graduate & Internship Opportunities
-
-Open to on-site, hybrid, and remote opportunities.
-
-## 🔗 Connect With Me
-
-🌐 [Portfolio Website](https://mari-09-m.github.io/Portfolia-Mari/)
-
-📄 [View My CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=31)
-
-💻 [My Repositories](https://github.com/mari-09-m?tab=repositories)
-
-📧 [Email Me](mailto:Lhaagiimaa@gmail.com)
-
----
-
-*Security investigations are conducted in authorised academic environments. Sensitive information and confidential evidence are not shared publicly.*
-  
+I’m open to internships, graduate programmes, trainee positions and junior roles across cybersecurity and information security. I’m based in Dublin and open to on-site, hybrid and remote work.
