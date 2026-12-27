@@ -6,7 +6,7 @@ I investigate what network traffic and Android data can tell us about an inciden
 
 Open to relocation · On-site, hybrid or remote
 
-[Portfolio](https://mari-09-m.github.io/Portfolia-Mari/) · [CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=20261227) · [Cover Letter](https://mari-09-m.github.io/Portfolia-Mari/#cover-letter) · [LinkedIn](https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/) · [Email](mailto:Lhaagiimaa@gmail.com)
+[Portfolio](https://mari-09-m.github.io/Portfolia-Mari/) · [CV](https://mari-09-m.github.io/Portfolia-Mari/Public-CV.pdf?v=20261227d) · [Cover Letter](https://mari-09-m.github.io/Portfolia-Mari/#cover-letter) · [LinkedIn](https://www.linkedin.com/in/mari-lkhagvadulam-boldbayar-a59346331/) · [Email](mailto:Lhaagiimaa@gmail.com)
 
 ## Featured Projects
 
@@ -57,7 +57,7 @@ Our team built a travel website with HTML, CSS and JavaScript. The family tour p
 **National College of Ireland** · Dublin
 
 - **MSc in Cybersecurity** · Expected August 2027
-- **Higher Diploma in Science in Computing** · May 2026 · NFQ Level 8 · Second Class Honours, Grade 1 (2.1)
+- **Higher Diploma in Science in Computing** · May 2026 · NFQ Level 8
 
 [Full education history](https://mari-09-m.github.io/Portfolia-Mari/#education) · [My research on smart meter privacy in Ireland](https://mari-09-m.github.io/Portfolia-Mari/#privacy)
 
